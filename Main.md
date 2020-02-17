@@ -1,3 +1,3 @@
 Contents
 
-[[Event Naming Pattern]]
+- [[Event Naming Pattern]]
